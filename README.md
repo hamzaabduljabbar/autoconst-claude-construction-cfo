@@ -124,4 +124,4 @@ mistake bad data for good.
 
 ## Built by
 
-Hamza Jabbar — hamzajabbar.online
+Hamza Jabbar — thehamzajabbar.com

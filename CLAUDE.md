@@ -153,4 +153,4 @@ review flags for a human to check.
 
 ## Author
 
-Hamza Jabbar — hamzajabbar.online
+Hamza Jabbar — thehamzajabbar.com
